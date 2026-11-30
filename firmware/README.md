@@ -1,38 +1,38 @@
-# ESP32 Weather Station
+﻿# ESP32 Weather Station
 
 Shows the current weather for a city on the 0.96" OLED: city name, local time, temperature,
 description, humidity, wind, and a small drawn icon (sun / moon / clouds / fog / drizzle /
 rain / snow / thunder). Boots on **Haifa**; every button press goes to the next city:
-Haifa → Tel Aviv → Jerusalem → Buenos Aires → New York → London → Tokyo → Reykjavik → …
+Haifa â†’ Tel Aviv â†’ Jerusalem â†’ Buenos Aires â†’ New York â†’ London â†’ Tokyo â†’ Reykjavik â†’ â€¦
 
 Data comes from [Open-Meteo](https://open-meteo.com/) (free, no API key). Each city is
 cached for 10 minutes, so cycling back to a city is instant.
 
 ```
-┌────────────────────────────┐
-│Haifa                  09:15│
-│────────────────────────────│
-│   \ | /     18 °C          │
-│  -  ●  -                   │
-│   / | \     Clear sky      │
-│             71% 16km/h  1/8│
-└────────────────────────────┘
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚Haifa                  09:15â”‚
+â”‚â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”‚
+â”‚   \ | /     18 Â°C          â”‚
+â”‚  -  â—  -                   â”‚
+â”‚   / | \     Clear sky      â”‚
+â”‚             71% 16km/h  1/8â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
 ```
 
 ## Wiring
 
-All parts use the left header row of the board (3V3 … G33, G32, G25, G26 … GND).
+All parts use the left header row of the board (3V3 â€¦ G33, G32, G25, G26 â€¦ GND).
 I2C runs on non-default pins: `Wire.begin(33, 32)` (SDA = G33, SCL = G32).
 
 | Part | ESP32 pin |
 |---|---|
 | OLED VCC / GND | 3V3 / GND |
 | OLED SCL / SDA | G32 / G33 |
-| Push button | G25 ↔ GND (internal pull-up, no resistor) |
-| TMB12A03 active buzzer (optional, click on press) | long leg (+) → G26, short leg → GND |
+| Push button | G25 â†” GND (internal pull-up, no resistor) |
+| TMB12A03 active buzzer (optional, click on press) | long leg (+) â†’ G26, short leg â†’ GND |
 
 The board's GND pin is needed by the OLED, button and buzzer: run it to the breadboard's
-blue (–) rail and connect all three to that rail.
+blue (â€“) rail and connect all three to that rail.
 
 ## Setup
 

@@ -6,7 +6,9 @@ constexpr uint8_t PIN_SDA = 33;     // OLED SDA  (Wire.begin(33, 32))
 constexpr uint8_t PIN_SCL = 32;     // OLED SCL
 constexpr uint8_t PIN_BUTTON = 25;  // push button between G25 and GND (internal pull-up)
 constexpr uint8_t PIN_BUZZER = 26;  // optional TMB12A03 active buzzer (+, long leg), other leg to GND
-constexpr bool BEEP_ON_PRESS = true;
+// Off: in the current breadboard build the buzzer shares G25 with the button and G26 is tied
+// to GND, so driving either HIGH could short the pin. Re-enable after moving the buzzer to G26.
+constexpr bool BEEP_ON_PRESS = false;
 
 // ---- Timing ----
 constexpr uint32_t REFRESH_MS = 10UL * 60UL * 1000UL;  // re-fetch a city after 10 min

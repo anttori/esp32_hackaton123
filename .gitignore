@@ -4,3 +4,4 @@ dump/tmp.bin
 dump/c_*.bin
 firmware/.pio/
 firmware/weather_station/secrets.h
+tools/pin_diag/.pio/

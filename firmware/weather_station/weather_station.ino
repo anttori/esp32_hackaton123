@@ -190,8 +190,10 @@ void render() {
 void setup() {
   Serial.begin(115200);
   pinMode(PIN_BUTTON, INPUT_PULLUP);
-  pinMode(PIN_BUZZER, OUTPUT);
-  digitalWrite(PIN_BUZZER, LOW);
+  if (BEEP_ON_PRESS) {
+    pinMode(PIN_BUZZER, OUTPUT);
+    digitalWrite(PIN_BUZZER, LOW);
+  }
 
   Wire.begin(PIN_SDA, PIN_SCL);
   u8g2.begin();
