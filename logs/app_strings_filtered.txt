@@ -1,0 +1,1736 @@
+010030 esp-idf: v4.4.5 ac5d805d0e
+010050 arduino-lib-builder
+010070 16:41:45
+010080 Jun 12 2023
+010090 v4.4.5
+010120 Flappy 
+010128 press to start
+0131de pxRingbuffer->pucRead >= pxRingbuffer->pucHead && pxRingbuffer->pucRead < pxRingbuffer->pucTail
+01323e pxRingbuffer->pucRead == pxRingbuffer->pucFree
+01329f pucItem <= pxRingbuffer->pucTail
+0132c0 pxCurHeader->xItemLen <= pxRingbuffer->xMaxItemSize
+013364 pxRingbuffer->pucFree <= pxRingbuffer->pucHead + pxRingbuffer->xSize
+013468 pxHeader->xItemLen <= pxRingbuffer->xMaxItemSize
+013499 pcReturn >= pxRingbuffer->pucHead && pcReturn <= pxRingbuffer->pucTail
+0134e0 pcReturn >= pxRingbuffer->pucHead && pcReturn < pxRingbuffer->pucTail
+013569 pxRingbuffer->pucAcquire >= pxRingbuffer->pucHead && pxRingbuffer->pucAcquire < pxRingbuffer->pucTail
+013627 pxRingbuffer->pucWrite <= pxRingbuffer->pucHead + pxRingbuffer->xSize
+01366d *pvItem2 < *pvItem1
+0136f9 xReturn <= pxRingbuffer->xSize
+013718 xBufferSize > 0
+013728 xBufferType < RINGBUF_TYPE_MAX
+013747 pxRingbuffer
+013824 xRingbufferGetMaxItemSize
+01383e vRingbufferDelete
+013850 vRingbufferReturnItemFromISR
+01386d vRingbufferReturnItem
+013883 xRingbufferReceiveUpToFromISR
+0138a1 prvReceiveGenericFromISR
+0138ba prvReceiveGeneric
+0138cc xRingbufferReceive
+0138df xRingbufferSendFromISR
+0138f6 xRingbufferSend
+013906 prvGetFreeSize
+013915 prvCheckItemFitsDefault
+01392d prvSendItemDoneNoSplit
+013944 prvAcquireItemNoSplit
+01395a prvGetItemDefault
+01396c prvReturnItemDefault
+013981 prvCopyItemAllowSplit
+013997 prvCheckItemFitsByteBuffer
+0139b2 prvCopyItemByteBuf
+0139c5 prvGetItemByteBuf
+0139d7 prvReturnItemByteBuf
+0139ec xRingbufferCreate
+013a1a GPIO number error
+013cb5 GPIO pull mode error
+013fd1 cmd_desc != NULL
+013fe2 cmd_desc->cur != NULL
+01448d periph < PERIPH_MODULE_MAX
+0144cd periph_module_disable
+0144e3 periph_module_enable
+014b91 phys_offs != SPI_FLASH_CACHE2PHYS_FAIL
+014be1 it != NULL
+014bec ota_app_count < 16 && "must erase the partition before writing to it"
+014ce5 boot_comm
+014da7 bootloader_mmap
+014e0a mosi_len <= 32
+014e53 miso_len <= 32
+014e62 miso_byte_num <= 4
+0150cf Calculated hash
+015110 Expected hash
+01511e handle != NULL
+015169 ret == 0
+015172 bootloader_sha256_finish
+01518b bootloader_sha256_data
+0151a2 partition
+015251 iterator != NULL
+015262 partition != NULL
+0153cb s_mmap_page_refcnt[i] > 0
+0153e5 0 && "invalid handle, or handle already unmapped"
+015493 len_remain < len
+0154ce len_remain < length
+015565 bus_acquired
+01562b chip_status == 0
+015706 other_cpuid == 1
+0159ba false && "Failed to lock threads list!"
+015aa4 tls != NULL
+015d01 cpu_start
+015eb4 Backtrace:
+015ed2  |<-CORRUPTED
+015ee0  |<-CONTINUES
+015eee core_id<portNUM_PROCESSORS
+015f77 ?Guru Meditation Error: Core 
+015fbe  and returning...
+015fd4 ELF file SHA256: 
+016023 Rebooting...
+0160e3 do_core_init
+016102 Brownout detector was triggered
+016156 SingleStep 
+016162 HwBreakpoint 
+016197 Watchpoint 0 triggered 
+0161af BREAK instr 
+0161bc BREAKN instr 
+0161ca DebugIntr 
+0161d5  register dump:
+0161e5  was running in ISR context:
+01623e PC      
+016247 PS      
+016250 A0      
+016259 A1      
+016262 A2      
+01626b A3      
+016274 A4      
+01627d A5      
+016286 A6      
+01628f A7      
+016298 A8      
+0162a1 A9      
+0162aa A10     
+0162b3 A11     
+0162bc A12     
+0162c5 A13     
+0162ce A14     
+0162d7 A15     
+0162e0 SAR     
+0162e9 EXCCAUSE
+0162f2 EXCVADDR
+0162fb LBEG    
+016304 LEND    
+01630d LCOUNT  
+016318 >b@?Gb@?Pb@?Yb@?bb@?kb@?tb@?}b@?
+0163fc Interrupt wdt timeout on CPU0
+01641a Interrupt wdt timeout on CPU1
+016469 IllegalInstruction
+01647c Syscall
+016484 InstructionFetchError
+01649a LoadStoreError
+0164a9 Level1Interrupt
+0164b9 Alloca
+0164c0 IntegerDivideByZero
+0164d4 PCValue
+0164dc Privileged
+0164e7 LoadStoreAlignment
+0164fa InstrPDAddrError
+01650b LoadStorePIFDataError
+016521 InstrPIFAddrError
+016533 LoadStorePIFAddrError
+016549 InstTLBMiss
+016555 InstTLBMultiHit
+016565 InstFetchPrivilege
+016578 InstrFetchProhibited
+01658d LoadStoreTLBMiss
+01659e LoadStoreTLBMultihit
+0165b3 LoadStorePrivilege
+0165c6 LoadProhibited
+0165d5 StoreProhibited
+0165e5 Cp0Dis
+0165ec Cp1Dis
+0165f3 Cp2Dis
+0165fa Cp3Dis
+016601 Cp4Dis
+016608 Cp5Dis
+01660f Cp6Dis
+016616 Cp7Dis
+016639 d@?8d@?id@?|d@?
+016675 e@?!e@?3e@?Ie@?Ue@?ee@?
+01668d ^@?xe@?
+0166dd f@?bus_cfg->scl_low > 0
+016724 scl_high > 13
+0167d9 translate_path
+0168a7 @fd >=0 && fd < 3
+0168d8 s_ctx[fd]->peek_char == NONE
+0168fb fd >= 0 && fd < 3
+016ba0 old_size > 0
+016c29 dram_alloc_to_iram_addr
+016d41 start_ptr
+016dab used
+016db0 free
+016e3c current && "free list cannot have a null entry"
+016faa prev && "prev_free field can not be null"
+016fd4 next && "next_free field can not be null"
+0170f3 sl_map && "internal error - second level bitmap is null"
+0172aa prev && "prev physical block can't be null"
+017353 next && "next physical block can't be null"
+0173e5 block_trim_used
+017402 block_merge_next
+017413 block_absorb
+017420 block_merge_prev
+01743b block_split
+017447 block_trim_free
+017457 search_suitable_block
+01746d block_locate_free
+01747f control_construct
+017491 remove_free_block
+0174a3 insert_free_block
+017529 head != NULL
+0175a3 reserved[i].start <= reserved[i].end
+0175f8 reserved[i + 1].start > reserved[i].start
+017622 memory_layout
+017691 s_prepare_reserved_regions
+017977 PID2IRAM
+017980 PID3IRAM
+017989 PID4IRAM
+017992 PID5IRAM
+01799b PID6IRAM
+0179a4 PID7IRAM
+0179ad PID2DRAM
+0179b6 PID3DRAM
+0179bf PID4DRAM
+0179c8 PID5DRAM
+0179d1 PID6DRAM
+0179da PID7DRAM
+0179e3 SPIRAM
+017a08 py@?
+017a1c ry@?
+017a30 wy@?
+017a45 y@? 
+017a59 y@?@
+017abd y@? 
+017ad1 y@?@
+017bf4 ``__2
+0180d8 result == core_id || result == SPINLOCK_FREE
+01817e core_id == lock->owner
+01824f svd != NULL
+01827e is_vect_desc_usable
+018292 find_desc_for_source
+01836f slowclk_cycles < 32767
+018499 ERROR
+019d76 @?30
+019d7e @?40
+019d86 @?50
+019d8e @?d0
+019d96 @?e0
+019d9e @?f0
+019da6 @?g0
+019dae @?h0
+019db6 @?i0
+019dbe @?j0
+019dc6 @?k0
+019dce @?l0
+01a18a ETSTimer
+01a2af apb_ticks_per_us >= 3 && "divider value too low"
+01a458 lock
+01a498 result == core_id || result == SPINLOCK_FREE
+01a50c core_id == lock->owner
+01a55e  has been detected.
+01a624 main
+01a629 res == pdTRUE
+01a663 pxTCBBufferTemp != NULL
+01a6da pxQueueSetContainer
+01a70f pxQueueSetContainer->uxMessagesWaiting < pxQueueSetContainer->uxLength
+01a756 pxQueue
+01a8c3 uxMaxCount != 0
+01a8d3 uxInitialCount <= uxMaxCount
+01aa80 pxMutex
+01aa88 pxQueue->uxItemSize == 0
+01abba vQueueDelete
+01abc7 uxQueueMessagesWaiting
+01abde xQueueReceiveFromISR
+01abf3 xQueueSemaphoreTake
+01ac07 xQueueReceive
+01ac15 xQueueGiveFromISR
+01ac27 xQueueGenericSendFromISR
+01ac40 prvNotifyQueueSetContainer
+01ac5b xQueueGenericSend
+01ac6d xQueueCreateCountingSemaphoreStatic
+01ac91 xQueueTakeMutexRecursive
+01acaa xQueueGiveMutexRecursive
+01acc3 xQueueGenericCreate
+01acd7 xQueueGenericCreateStatic
+01acf1 xQueueGenericReset
+01ad04 pxTCB
+01adf8 cpuid < 2
+01aebb pxEventList
+01aec7 pxUnblockedTCB
+01aed6 pxTimeOut
+01aee0 pxTicksToWait
+01afb6 pxTCB->uxMutexesHeld
+01aff3 uxIndexToWait < 1
+01b005 uxIndexToNotify < 1
+01b027 pxTCB->ulNotifiedValue[ uxIndexToNotify ] == ~0UL
+01b0ec IDLE
+01b280 prvDeleteTCB
+01b28d prvDeleteTLS
+01b2f4 lock != NULL && "Uninitialized lock used"
+01b3c7 check_lock_nonzero
+01b3da lock_release_generic
+01b3ef lock_acquire_generic
+01b404 _lock_close
+01b483 wifi
+01b4af ?blk >= 0 && blk < EFUSE_BLK_MAX
+01b62b bits_counter <= req_size
+01b868 checksum_size <= 32
+01b8ae Calculated checksum
+01b8c2 Image checksum
+01b8eb CORE
+01b903 EXTRA_INFO
+01b90e elf_write_core_dump_info
+01b927 elf_write_core_dump_user_data
+01b945 elf_add_segment
+01b963 elf_write_segment_header
+01b97c elf_process_note_segment
+01b995 elf_write_note
+01b9a4 elf_add_note
+01b9dd elf_write_file_header
+01bb05 cks_ctx
+01bde4 mesh
+01bdf5 ESPNOW
+01be9b vRQ>
+01beca 8STs
+01bf04 LwH'
+01bf3c new_engine != NULL
+01bf86 engines_in_use <= 3
+01c00a sha_get_engine_state
+01c077 coexist adapter function is NULL
+01c130 9da3695
+01c138 0f80fa0
+01c176 @?St9bad_alloc
+01c5b7 @0000000000000000                INF
+01c5e8 0123456789abcdef
+01c5f9 0123456789ABCDEF
+01c8a7 @0000000000000000                Infinity
+01c941 Balloc succeeded
+01c952 POSIX
+01ca82 ASCII
+01caa2 ASCII
+01cb85 O8M2
+01cbf4 vH7B
+01cc24 W4vC
+01cefb @0000000000000000                
+01d38f @0000000000000000                
+0200c5 #@?X
+0200cf ? $@?H$@?
+0200e0 $a@?
+0201c3 ?H{@?
+0201d5 1@?B0@?
+0201f1 0@?t0@? 
+020234 ,:@?
+020245 =@?">@?
+020251 >@?{>@?
+02028d >@?i>@?Z>@?G>@?
+02029d <@?4>@?
+0202b1 =@?C=@?
+0202cd {@?R?@?V?@?
+0202e1 C@?L?@?
+0202ed ?@?LD@?
+020310 J@@?
+020315 C@?u@@?zD@?
+020329 A@?"A@?BA@?
+020339 C@?gA@?
+020359 D@?8B@?
+020364 [B@?
+020380 wC@?
+020389 C@?bC@?
+0203ac 4C@?$
+020409 D@?4
+020421 D@?D
+020459 F@?D
+02047f ?!J@?
+0204b5 J@?~J@?7H@?lJ@?
+0204c5 H@?fH@?ZJ@?
+0204d1 H@?IJ@?
+0204d9 H@?9J@?4I@?
+0204e9 I@?{I@?
+0204f9 I@?L
+020504 =K@?IK@?gK@?h
+020534 2L@?
+02054b Q#M@?eM@?t
+020575 N@?'O@?aO@?
+02059d O@?AP@?pP@?
+0205c1 Q@?XQ@?iQ@?rQ@?x
+0205f9 R@?|
+020607 @be@?
+02060d S@?ER@?QR@?
+020619 R@?bR@?
+02062d R@?tR@?
+02065b ?!V@?
+020661 U@?T}
+020679 V@?=X@?
+020687 ?QX@?=
+020698 `X@?
+0206e9 Z@?8Y@?
+0206f7 ?#Z@?
+020715 Z@?\
+020739 [@?x[@?
+020755 [@?t
+02075b @ \@?
+020765 \@?@
+020799 ^@?6|
+0207db ?4_@?O_@?
+0207e5 _@?,!
+020813 ?h_@?p_@?|!
+02081f ?gfff8
+02082b ?x_@?
+020835 _@?#a@?
+02084d _@?x!
+020855 _@?#`@?`
+020867 ?2`@?
+020877 ?R7@?
+0208cb @#a@?
+0208d1 a@?&a@?
+0208e0 +a@?
+0208e5 _@?Wb@?=a@?Va@?ba@?pa@?
+020919 a@?#a@?
+020921 b@?Vb@?
+02093d `@?@f@?xc@?l
+02094d c@? f@?
+020965 f@?2g@?
+02096d g@?$g@?
+02099f ?Hg@?
+020a5d h@?Ii@?
+020a65 h@?>i@?3i@?
+020a85 h@?Ti@?
+020a8d i@?)i@?`i@?
+020a9f ?Rl@?
+020acd v@?p
+020ae9 u@?"v@?0v@?ff
+020b52 @?`>
+020ba2 @?8#
+020c4a @?8&
+020e65 ELF4
+020ff2 p09Y
+02109a @?T"
+02110c $a@?
+021203 ?aCoc
+021369 m@?<n@?
+021398 0p@?
+0213a1 p@?Am@?
+0213a9 m@?`m@?
+0213bd j@?tj@?nj@?
+0213e5 H00t
+02149b  !!}
+0214d1 1@3c@
+0214d9 1PZc
+021517   tZ
+021557 H174]M
+0215a5 D@@tF
+021621 K"fD
+02187a wKDfG
+0219b3 KwfD
+021b7e : VJ
+021c4d  0t-
+021d6d "D4eF
+021f1f Z:92V
+021ff1 f#PS
+022025 03!9a
+022035 Y:XJ
+022049 $`aA
+022089 D#Z3
+0220ab D#pp
+0220d4 3#:w
+022108 UPPt
+022116 !@`$YA
+022135 1:yp
+0222eb  b ""
+0222f2 3#2a
+0222fb D#0 
+0223df 9B@@
+0223fb 03!2R
+02247f 00tGZO
+0224be )A'c
+0224db D@" 
+0226a3 00t `t91@ t2
+02270c @@tV$
+02272a "#)q
+02272f ##)a
+02273d YQ"Q
+02279b  `t"
+022834 '9!V
+022907  pt"
+022959 @Cc!
+022b62 )$!}
+022b73 "T |
+022e2d 74]B
+022e46 @3 2B
+022e72 pD BB
+022efe @@dBB
+02302f wg!}
+02320b HQ0D
+023210 8a0D
+023227 X!P3
+023323 00t@@tPPt``t
+0233f7 :678
+02343a :576
+023462 Z3Q_
+023557  b "
+02400e  &#"&3&&
+02418f hVe~
+024197 "'hUeq
+024444 #+i#g
+0244b0 bc1bc0Z48
+0246ae dG6"W6
+0247a0 2b12b0p&
+02484c B#,@
+0248c5 Bc1Bc.Bc0
+02497b PPt``t
+024c3e @ tA
+024c6a hSg4
+024ca6 dzf|
+024d59 i!Y1
+024e3b H!@" 
+024f33 00t@@t
+024f97 PPtVS
+025011 YA9QIq
+025224 8EfS;
+025233 j"2B
+025275 300t77
+0252a9 8t!D
+025516 '3hb
+0255be 300t2H
+0255cd '3_R
+0259da :9*|
+025a5a Y1KV
+025b6d "", 
+025bc3 K3*3|
+025c6b 2"ev
+025eef "),0"
+025efd X2P3
+026005 iqZhx
+02601e *1rJ
+026119 *WK"z"
+02613f X705 
+02617f  B 0# 
+0263fa jwb'
+02667c hqjix
+026834 bi0bi-bi.
+026872 :"1[
+026a5f :  t
+026ac8 3000
+026cd1   B eH
+026d93 I!ra
+026e94 H1*$
+026f22 008A0?000t7
+026f49 zrrd7
+026f71 `& Q2
+027099 R"7,
+0270ab R"7R
+0270b0  Rb7
+0270b6 ""7'
+027194 9000
+0278c0 770J
+027c81 DhaI#B
+027c89 jDIa
+027e2f :20C G
+027e6e  R @
+027ebe KwHE
+027f38 px rb
+027f41 xAz"
+027f61 0" qj
+027f79 p" "e
+027f82 IAIQIa
+0280b8 )*):)J)Z)j)z)
+028122 yJyZyjyzy
+028160 8BiR
+028166 iB8b
+02816b 39b-
+02825f PR Y3
+0282a6 "Y3)#
+0283e7 9"92
+028438 :92=
+028593 $JH8
+0285f9 Ha&$
+028631 DBR 
+02863c DBR!
+02865a `& Qw
+028735 i19!=
+0287bf qhag
+0288b2 9hqV
+0289b7 f&uh
+0289f5 f7Ki
+028a37 fbU!
+028a82 fbU 
+028a8d fbU!
+028a9f ~06c
+028aab hqg3
+028d55 g3t|
+028e0b 8H3&
+028e2d Zx!&'-x
+028e8c ~Jww8
+028f13 9q1I
+028f2b 2IrRb
+028f9a 8bib
+028fb7 `v w
+028ff7 c ZT
+02904c +hb:f
+029107 .j39
+029209 8a0U
+02943f  B !
+0295d0 8$9*
+0297f2 00tQ
+029ab2 91)!
+029bfd 050a
+029ca4 81&Zl
+029ccc &jLfz
+029df1 3K"f
+029e09 #5!x
+029e61 #5!b
+029eb4 #-AM
+029f47 r@!-
+029f4d b@1 
+02a13c 929"
+02a141 3IB9
+02a421   t0"
+02ad88 Y004
+02b73f )!  t
+02b783 )!  t
+02b960 iayq
+02baee  B |
+02bb79  @t B
+02bb80 @"CB!
+02bbcc 9*y:YJv
+02bd11  uAb
+02bd50 i&)C
+02becb ::<*
+02c0ea +9b"
+02c13f * Vz
+02c4fb jU@c
+02c82f 404A
+02c86a YBXRjU
+02c9e0 PPtV
+02ca1c 96IF)VYf
+02ca5d 'hEG
+02cb00 q )g!N
+02cb3b , $A
+02cb77 iWR'
+02cc91 Y"i2"
+02cf57 PZ0PPt
+02d043 @@tW
+02d091 @3 f
+02d0e8 4I1r
+02d1c7 pqEw
+02d24b JPpD
+02d2de *iZ `t
+02d2f4 pf |
+02d33e w rT
+02d3cf pf i
+02d672 :"1G
+02d7a1 *1:?
+02d7de zyzx
+02d889 @3 V
+02d967 91IARa
+02dacd 1 "1
+02dae5   T 
+02dbc1 ; A-
+02ddc2 + en
+02df5c +UBJ
+02df92 ba'aH
+02dfb8 2!09Q2!19a2!2)
+02e152 :,\X
+02e24c <)!"
+02e75d @:cA^
+02e988 P"C U
+02ed5e &"&&23|
+02efe9 @UcK
+02f158 G39K2
+02f493 B8"iQRa
+02f5d2 ;DPD
+02f602 IAIQ
+02f633 JHBe
+02f69b )A)Q
+02f6cf J""c
+02f73d D"A>BQ$
+02f751 82Q2
+02f7ad $f#F
+02f7ee <C :
+02f826 ,9a9q
+02f84a @t @
+02fa74 -`& 
+02fabc L+jb
+02fc5b 8918
+02ff21 Y!Ra
+02ffe6  u"H
+030053 u"H""
+03007a u"H*"
+0300a1 u"H2"
+0300a9 H3"H4RH5RH6RH7
+0300c8 u"H:"
+0300d0 H;"H<RH=RH>RH?
+0300ef u"HB"
+0300f7 HC"HDRHERHFRHG
+030116 u"HJ"
+03011e HK"HLRHMRHNRHO
+03013d u"HR"
+030145 HS"HTRHURHVRHW
+030164 u"HZ"
+03016c H["H\RH]RH^RH_
+03018b u"Hb"
+030193 Hc"HdRHeRHfRHgP
+0301d5 X)"DJ
+030212 HHbHI
+03021c ubHJ
+030228 L"D\
+030231 M"D]
+030246 O"D_
+03024e DP"DQ
+030269 DT"DU
+030284 DX"DY
+03028e u"DZ
+0302d6  u"DJ
+0302df DH"DK
+03030d  u"EJ
+030324 EL"EM
+03032e u"EN
+03033e EP"EQ
+030348 u"ER
+03035b  u"EV
+030373 EWbDI
+03037d ubDJ
+030398 u"EJ
+030524 BIA"
+03052c  XA)q
+030558 `" b
+03055e `" b
+030569 `" )
+0305a0 Pf0X
+0305ae w0ZfzfJF
+0305d7 pf jeJ
+030608 `U0Z\
+03060e B@@d
+03061d F@@d
+03062e pf j
+030640 w0X"jU
+03065f `U0Z_
+030685 pf j
+030697 w0X2jU
+0306b6 `U0Z^
+0306dc pf j
+0306ee w0XBjU
+03070d `U0ZX
+030733 pf j
+03073a ZDhS
+03073f z0@w
+030745 w0XRjU
+03074e F@@d
+030754 K@@T
+03075d I@@d
+030764 `U0ZY
+03078a pf j
+030793 hc@{0
+03079c w0XbjU
+0307bb `U0ZZ
+0307e1 pf j
+0307f2 @w02
+0307f7  Xr"
+030818 `U0Z[
+03083e pf j
+030867 A@0#
+03086d C@0c
+030872 `b00*A f08
+03087f :"*fX
+030886 G@P5
+030891  #0P3A0"0*&)1
+0308bf "0*#2&
+0308c9 :"81:"*D
+0308f2 `3 h
+0308fa A@`v
+030900 C@`&
+030905  w0`*Ah
+03090f JCjU '08-Z"
+03091b B@0s
+030921 G@0S
+030926 pu00SAPw0X
+03093f z\*UZV
+030966 M@@T
+03098c A@`f
+030991 i!h1
+030996 C@`V
+03099b h!PV0h1Y!`ZAh!PV0h
+0309ae j3:Ux=
+0309b5 G@p7
+0309bb B@pg
+0309c0 `c0p3A0f0jUh
+0309d4 30b&
+030a26 C@ b
+030a2c A@ 2
+030a32 M`c08
+030a43  *A f0
+030a53 3A0"0zf8!*f
+030a89 I@0#
+030ab4 p3 :
+030abe C@P5
+030ace PZA**P30*3x]
+030adb G@pW
+030ae1 B@p'
+030aea !pSAP"0
+030af2 Y0*3
+030afc U0"*
+030b52 C@`&
+030b5a  *0`jA`"0h
+030b65 zvz"Xm
+030b6c G@Pu
+030b72 B@Pe
+030b7b !PsApf0j"
+030b85 j0@f
+030bd3 pf j
+030bdd A@0s
+030bed 00:A0
+030bfa G@`v
+030bff 8}ZS
+030c04 B@`6
+030c09 070`sAp30ZZ:U
+030c1f s02*
+030c44 U0:U
+030c73 A@ r
+030c79 C@ R
+030c92 G@0c
+030c98 B@0#
+030c9d  &0h
+030ca2 03A0"0*U
+030cab 40r&
+030cd2 "0:"
+030cf9 P3 :
+030d0b )aV2
+030d28 KD:"XAhq)
+030d32 KUYAIQW
+030e57 P`TJU`w
+030e6d w4$R
+030e8f JFz3m
+031084 PXARC
+031233 @@t]
+031286 @?6A
+0312f6  B 2"
+031402 I!Ra
+031434 I!Y1iAyQ9
+031484 PPt@C
+0314f3 "Rpe
+0314fa 0S G2
+0315bf   `)X"
+031755 2IAZX
+03187f UZRY
+031890   t"a
+031a42 c#&)
+031a5a fIvY
+031b3d XbH2
+031bf1 @@t-
+031ef1 @@t-
+031f4c :f`r
+0322c8 KJ`D
+0322f3 `w b
+0322fc pv b
+032307 pf i3
+032403 DJER
+032503 h2xB
+032708 92Bb
+0329ba dPqA
+032b5b PStP
+032bb5 fDkB
+032ceb PStP
+032e4f PStP
+032eff xBp`
+032f14 pKAV$
+032f2d IBAf
+032f54 XBpt
+032f6b YBQX
+032fa2 xBX2
+033117 I2HB
+03311d PD IBH
+033141 ypqA
+033148 JEH$
+0331ab vpqA
+033210 ` 4F
+03321e JEH$
+033308 )C!r
+0336b3 f bS
+033807 j"`h
+033a0f IaYqi
+033a49 Yqba
+033d02 B*:]
+033d25 I*I:IJIZIjI
+033e4d t<z  D
+033ec2 X$Z""
+033efe X$Z""
+033f36 X$Z""
+033f6c X$Z""
+033fa2 X$Z""
+033fde X$Z""
+034139 RY$W,
+034165 RY$W,
+03418c KRY$W,
+03429a BaD"a
+0342f3 *DBa
+03432a ZQRa
+0344bf ,Fbg
+0345d7 ,Fbh
+0345eb `hSba
+03473b ,C2b
+034757   tF
+03476c ,C2b
+03481b {3P3
+034933 ,C2b
+034964 ,C2b
+0349fb ,C2b
+034a17 00tF
+034a2c ,C2b
+034abb ,C2b
+034aeb ,C2b
+034afd 0_1Ba
+034c01 {3@3
+034d2d 2BR1
+034d36 Lr2a
+034d7d "CPR
+034d8c " f 
+034d93 BCQba
+034db6 0" "Y
+034e1c  # "a
+034e33  $0Ra
+034f2f b:Ra
+034f52 900tW
+034f8a LeB!
+034fe3 LfJYg
+03503f Ls"!
+03507d `@t2a
+035089 D@@t
+035093 BF7,
+0350c7 0_1@B!PD
+0350f8 ::ZZ
+035125 "F9J+"
+035137 G*!2!
+035143 :""a
+035157 jURa
+035168 02 2a
+03518f fZ2:DBa
+0352f7 ,C2b
+035327 ,C2b
+03533e 0?19
+0353b7 ,C2b
+035453 ,C2b
+035483 ,C2b
+03551b ,C2b
+03554b ,C2b
+03560b ,C2b
+03562d Pf ba
+03569f {3P3
+0357bb ,C2b
+0357ec ,C2b
+035883 ,C2b
+0358b4 ,C2b
+03593f ,C2b
+03596f ,C2b
+035a0b ,C2b
+035a3b ,C2b
+035a58 rFPr
+035a5f "rFQa
+035b0f ZY"a
+035b28 ,C2b
+035b48 2BR"!
+035b8c Pe P5 
+035b9a Pf ba
+035c0b {3P3
+035c8c *&Fl
+035d27 ,C2b
+035d58 ,C2b
+035deb ,C2b
+035e07 00tF
+035e1c ,C2b
+035eab ,C2b
+035edb ,C2b
+035f6b {3P3
+036087 ,C2b
+0360b8 ,C2b
+036180 ,C2b
+03620b ,C2b
+03623b ,C2b
+03628e rFRBa
+0362e6 03A"
+0362eb 006 PSA"H
+0362f5 Pc V
+03634a JA &
+036400 0 4*$"
+03640b 04A"H
+036414 02 PTAP# VB
+036916 V*ub
+03692b  ) `P
+036934 P" 2
+036946  R )
+036985 00` r 
+0369f2 *+2!
+036a12 =jdi
+036a53 `DS@B
+036ad2 VjYB
+036b71 zvra
+036bae pfSr
+036c33 Jfba
+036c3e j"Po1Pf
+036c49 0o10f
+036c58 J90"c2!
+036c7d j32a
+036cde Z#"a
+036d10 JABa
+036d17  3SR!
+036da1 *32a
+036e01 j32a
+036f29 j32a
+036f6c @#S*U"!
+037017 JABa
+0371d1 t<z  D
+037246 X$Z""
+037282 X$Z""
+0372ba X$Z""
+0372f0 X$Z""
+037326 X$Z""
+037362 X$Z""
+0374bd RY$W,
+0374e9 RY$W,
+037510 KRY$W,
+0376d0 BaDQq
+0376db :;2a
+037738 *DBa
+037780 *fba
+03790b ,Fbg
+037a23 ,Fbh
+037a37 `hSba
+037b87 ,C2b
+037ba3   tF
+037bb8 ,C2b
+037c67 {3P3
+037d83 ,C2b
+037db4 ,C2b
+037e4b ,C2b
+037e67 00tF
+037e7c ,C2b
+037f0b ,C2b
+037f3b ,C2b
+037f4d 0_1Ba
+038053 {3@3
+038181 2BV1
+03818a Lr2a
+0381d1 "CTR
+0381e0 " f 
+0381e7 BCUba
+03820a 0" "Y
+03826c  # "a
+038283  $0Ra
+03837f b:Ra
+0383a2 900tW
+0383da LeB!
+038433 LfJYg
+038491 Ls"!
+0384d0 `@t2a
+0384dc D@@t
+0384e6 BF7,
+038518 0_1@B!PD
+038549 ::ZZF
+038575 "F9J+"
+038587 G*!2!
+038593 :""a
+0385a7 jURa
+0385b8 02 2a
+0385df fZ2:DBa
+038747 ,C2b
+038777 ,C2b
+038790 0?19
+038807 ,C2b
+0388d3 ,C2b
+03896f ,C2b
+03899f ,C2b
+038a2f ,C2b
+038a5f ,C2b
+038a81 Pf ba
+038af3 {3P3
+038c0f ,C2b
+038c40 ,C2b
+038cd7 ,C2b
+038d08 ,C2b
+038dc3 ,C2b
+038e5f ,C2b
+038e8f ,C2b
+038eac rFTr
+038eb3 "rFUa
+038f4b ,C2b
+038f63 ZY"a
+038f7c ,C2b
+038f9c 2BV"!
+038fe0 Pe P5 
+038fee Pf ba
+03905f {3P3
+039177 ,C2b
+0391a8 ,C2b
+03923f ,C2b
+03925b 00tF
+039270 ,C2b
+0392ff ,C2b
+03932f ,C2b
+0393bf {3P3
+0394db ,C2b
+03950c ,C2b
+0395a3 ,C2b
+0395d4 ,C2b
+03965f ,C2b
+03968f ,C2b
+0396e2 rFVBa
+03973a 03A"
+03973f 006 PSA"H
+039749 Pc V
+03979e JA &
+039854 0 4*$"
+03985f 04A"H
+039868 02 PTAP# VB
+039d81  ) `P
+039d8a P" 2
+039d94 bb"!
+039d9c  R )
+039dd9 00` r 
+039e46 *+2!
+039e69 :jdi
+039ea7 `DS@B
+039f26 V*ZB
+039fc5 zvra
+03a002 pfSr
+03a081 VzDb
+03a087 Jfba
+03a092 j"Po1Pf
+03a09d 0o10f
+03a0ac J90"c2!
+03a0d1 j32a
+03a132 Z#"a
+03a162 Vj6B
+03a168 JABa
+03a16f  3SR!
+03a1a3 VZ2b
+03a1f9 *32a
+03a25a j32a
+03a388 j32a
+03a3cc @#S*U"!
+03a421 :URa
+03a473 JABa
+03a5f6 " "S
+03a5fc !6@$ e
+03a6c3 YAiQya
+03a801  r 2a
+03a80b IAYQ"!)
+03a866 8Q!a
+03a89a HAXQ
+03a8f9 `S 2
+03a916 2JBhA@
+03a9e3 W3.1
+03aa07 Yaba
+03aa79 &&1|
+03aa97 &U*|
+03aad2 q )S
+03ab42 p  4
+03ab4e :"`4!H
+03ab58 "Gc?!
+03abbc @`@P4
+03abfa 0c @A!
+03ac13 HAXQ
+03ac5a 8aHq
+03ae7a )A9QHa
+03aeaf HAjcXQiAF
+03afc7 <c 3
+03afd4 8qR!
+03b027  _1 U
+03b032 `_1`U
+03b03d `RCP
+03b0f1 hD;f
+03b3d6 fia<
+03b3fd `& b
+03b44f R!*I
+03b462 b!*)
+03b5d9 )J):-
+03b65b H#G&1
+03b6e8 'jsm
+03b81f hCXDW
+03b82a PE r#
+03b8f5  & )
+03b9be p7 @A!
+03bae4 )JYZ
+03bb6c :" 01
+03bb77 01  
+03bcf3 9bIB=
+03bd14 U<SY
+03bd58 GhFx
+03be10 "00D
+03bf9d t<z  D
+03c012 X$Z""
+03c04e X$Z""
+03c086 X$Z""
+03c0bc X$Z""
+03c0f2 X$Z""
+03c12e X$Z""
+03c289 RY$W,
+03c2b5 RY$W,
+03c2dc KRY$W,
+03c3c6 PQ!j
+03c41f CYSJ
+03c461 @" "S
+03c4e0 BaD"a
+03c520 :DBa
+03c560 Jfba
+03c582 bC:z
+03c6d7 ,Gre
+03c6ef JORa
+03c708 ,DBe
+03c725 @@`Ba
+03c82b ,DBe
+03c83f @HSBa
+03c887 ztB!
+03c973 ,C2d
+03c98f @0tF
+03c9a4 ,C2d
+03ca3c {U`U
+03cac9 0JJI
+03cb13 ,ERc
+03cbab ,ERc
+03cbdc ,DBc
+03cc6f ,ERc
+03cc8b ``tF
+03cca0 ,DBc
+03ccd1 0JOI
+03cd2b ,ERc
+03cd5b ,DBc
+03ce13 ,C2b
+03ce43 ,C2b
+03ce81 0JJI
+03cecb ,C2b
+03cf67 ,C2b
+03cf97 ,C2b
+03d033 ,C2b
+03d063 ,C2b
+03d095 0JFI
+03d0f3 ,C2b
+03d123 ,C2b
+03d1b0 {U`U
+03d23d 0JJI
+03d287 ,ERc
+03d31f ,ERc
+03d350 ,DBc
+03d3e3 ,ERc
+03d414 ,DBc
+03d441 0JOI
+03d49b ,ERc
+03d4cb ,DBc
+03d563 ,C2d
+03d593 ,C2d
+03d5a9 $@3 
+03d5bb RC8R
+03d63f ,ERc
+03d66f ,DBc
+03d68c RD:B!
+03d730 {U`U
+03d7bd 0JJI
+03d807 ,ERc
+03d8d0 ,DBc
+03d963 ,ERc
+03d97f ``tF
+03d994 ,DBc
+03d9c5 0JOI
+03da1f ,ERc
+03da4f ,DBc
+03dad0 {3`3
+03db5d 0jki
+03dba7 ,ERc
+03dc70 ,ERc
+03dd03 ,ERc
+03dd34 ,ERc
+03dd61 0jhi
+03ddbb ,ERc
+03ddec ,ERc
+03de16 RC8BC9
+03de3f RC:&
+03de7f `@$`cA
+03de89 0`h psABC
+03df8c `@4JEB
+03df99 `dA@G
+03df9f `d ptApF V
+03dff5 2B:-
+03e00f `TSb
+03e169 V:'r
+03e2c7 j32a
+03e30e PVSZ
+03e3a6 *>Ba
+03e521 t<z  D
+03e596 X$Z""
+03e5d2 X$Z""
+03e60a X$Z""
+03e640 X$Z""
+03e676 X$Z""
+03e6b2 X$Z""
+03e80d RY$W,
+03e839 RY$W,
+03e860 KRY$W,
+03ea51 ":;|
+03ea5c BaD2a
+03ea8f :DBa
+03eaed bC>z
+03ec3f ,Gre
+03ec57 JORa
+03ec70 ,DBe
+03ec8d @@`Ba
+03ed93 ,DBe
+03eda7 @HSBa
+03edef ztB!
+03eedb ,C2d
+03eef7 @0tF
+03ef0c ,C2d
+03efa4 {U`U
+03f031 4JJI
+03f079 ,ERc
+03f113 ,ERc
+03f144 ,DBc
+03f1d7 ,ERc
+03f1f3 ``tF
+03f208 ,DBc
+03f239 4JOI
+03f293 ,ERc
+03f2c3 ,DBc
+03f37b ,C2b
+03f3ab ,C2b
+03f3e9 4JJI
+03f431 ,C2b
+03f4cf ,C2b
+03f4ff ,C2b
+03f598 ,C2b
+03f5c7 ,C2b
+03f5f9 4JFI
+03f657 ,C2b
+03f687 ,C2b
+03f714 {U`U
+03f7a1 4JJI
+03f7e9 ,ERc
+03f883 ,ERc
+03f8b4 ,DBc
+03f944 ,ERc
+03f977 ,DBc
+03f9a5 4JOI
+03f9ff ,ERc
+03fa2f ,DBc
+03fac7 ,C2d
+03faf7 ,C2d
+03fb0d $@3 
+03fb1f RC<R
+03fbd3 ,DBc
+03fbf0 RD>B!
+03fc94 {U`U
+03fd1d 4JJI
+03fd67 ,ERc
+03fdff ,ERc
+03fe30 ,DBc
+03fec3 ,ERc
+03fedf ``tF
+03fef4 ,DBc
+03ff25 4JOI
+03ff7f ,ERc
+03ffaf ,DBc
+040030 {3`3
+0400b9 4jki
+040103 ,ERc
+04019b ,ERc
+0401cc ,ERc
+04025f ,ERc
+040290 ,ERc
+0402bd 4jhi
+040317 ,ERc
+040348 ,ERc
+040372 RC<BC=
+04039b RC>&
+0403db `@$`cA
+0403e5 0`h psABC
+0404d7 `@4JEB
+0404e4 `dA@G
+0404ea `d ptApF V
+040541 2B>-
+04055b `TSb
+040858 PSSZD2!
+0408ee *>Ba
+040a4a " "S
+040a8f 00t-
+040b55  B 2H
+040bce @@$:9
+040bef @@$:
+040c02  D0"
+040c17 @@$:
+040c2b  D0F
+040c70 ":9@@$
+040c98  )0"H
+040cae  ) "H
+040d12 $@C!
+040d1a ":DJ:
+040d5f U#J3
+040d69 $Uf$
+040d73 #P@$
+040d85 E@@tf
+040dc1 @@`@
+040e1c  D BC
+040e28 PP` U
+040e37  D0F
+040e55 PPtJC}
+040e8d `gs}
+0411af 2s0"
+0412f0 78J0
+0412f5 404A
+041323 IkI1
+041350 ~G6h
+04135a 77$e@
+04138d `dAg
+0418d1 30bP
+041a0a K"K3
+041a7c #@B Ra
+041b00 2&{_,
+041b0e sA`w
+041bbc jww3L
+041cf8 JA`w
+041d72  Ht D
+041efe A+z@3
+041f0e A.y@3 
+041f1e A)y@3 
+041f2e A+y@3 
+041f7e |Acx
+041fac |0" l
+041fdc 1c{0"
+042022 1:x0"
+042071 1Nz0"
+042081 16z0"
+042160  !v|
+0421a5 j|e4
+0421d6 _|V$
+0421f1 1[|"
+04223f   `0"
+0422af nT`D
+0424aa 8B0>T7+
+0424b4 8B00D7*
+04268b AK{m
+042692 !H{]
+0426f5   $G
+0426fb A4{8
+042709 00$@3 9
+04284f :0 $8
+04285a  3 9
+044359 CPU 1
+04435f CPU 0
+044369 Hl`dhTX\480<LPptx|
+046437 0123456789abcdefghijklmnopqrstuvwxyz
+046536  on core 
+046585 memspi
+04668a out_write_protect!=NULL
+0467cf @generic
+0467d8 chip_generic
+046863 @issi
+0468e7 @mxic
+04696b @winbond
+046974 chip_wb
+0469dd  84@30@
+0469e9 0"0 
+046a92 I@@IPPI``IppI
+046d97 ? ?@?^D@?L?@?
+046dc5 N@?uN@?@N@?SN@?
+046e91 U@?=T@?T}
+046e9f ?oT@?
+046eb5 T@?L
+046ee3 @+V@?nV@?VV@?
+046f51 V@?aW@?{W@?
+046f61 W@?GZ@?jZ@?
+046fb5 ]@?k]@?0
+047028 )^@?
+04702d ^@?t^@?
+047041 ^@?0A
+0470bd ^@?!a@?
+0470d1 ^@?8_@?$_@?
+047139 j@?)l@?
+047157 @Al@?
+04717c fk@?
+047202 @?@#
+047424 @@@@
+047432 @?,#
+04745f ?KLKL
+047512 @?"1@?
+047521 1@?>2@?m2@?l9@?
+04753d 2@?,3@?d3@?
+047549 3@?Z9@?
+047555 4@?h4@?
+047561 4@?&5@?D9@?i5@?
+047571 5@?-9@?
+047579 5@?'6@?
+0475bd 9@?m6@?
+0475f9 8@?U7@?
+04760d 7@?m8@?
+047615 7@?P8@?>8@?$8@?
+0478be @?ff
+0478d6 @?X#
+0478f2 @?l#
+0478fe @?L!
+0479a0 rr@?1t@?
+0479ad r@? t@?
+0479c9 t@?Ss@?
+0479d5 s@?<n@?
+0479e5 p@?Wt@?,q@?mt@?Fq@?Gt@?sq@?;t@?
+047a05 q@?'r@?
+047a19 m@?mm@?zm@?`m@?)u@?
+047a2d u@?Ku@?bu@?
+047a39 u@?4
+047ad7 ?5uz
+047b03 9aXD7
+047b2d XT8&Z3X69&W
+047bf7 :9Qm
+047c19 9488&
+047d77 Y1YAYQ&
+047d92 81f#)
+047e8e "1Yq
+047f97 ``t,
+047f9c   tPPt
+048084 PPt@3
+04808a  3 "
+0480ae 8x!S
+048171 PPtY
+04824b "K3f
+04829f @9!L
+0482ab 91@e
+048425 *#Z"
+04846c 3XAI
+048545 G8'  
+048551 J300
+048579 rZTy
+04868f 3*3Q
+048705  JR!
+048747 @@tq
+048935 XC)!
+048b87 hw6$p
+048b99 zUpf
+048c67 peci!VJ
+048cb0 H!@uc
+048d4f h"h&
+048ece ZCxWG
+048fdf jz"W
+0490da e!U"
+0491af 00TV2
+049293  TA#
+04979b   t`"
+04982d :"""
+049967 C04 2b)
+049aed C04 2b)
+049e13  R @@t"
+04a07d 3K"f
+04a21a Y@@4
+04a284 "0  t
+04a3b3 BG5,
+04a3c0 $@3 ;"|
+04a405 U 0U
+04a41d W9uKR
+04a435 U*zw
+04a57c W6 R
+04a5cf U PT
+04a65f  B !
+04a75e  b@  
+04aa10   t00t@@tPPt
+04aadc  02 
+04ac75 0f 2
+04ac89 `6 b
+04aca7 82@3
+04acdc 0f 2
+04ad28 PX y
+04ad2d I"Y2
+04b003  !A0"
+04b069 HI!Y1iAyQ9
+04b0fe I8A0
+04b1d0 )Q2a
+04b202  D @
+04b210 *305
+04b229 D0BR
+04b22f @EPT
+04b23a D BR
+04b242 0EZ"
+04b292 302_
+04b298 0E@C
+04b2ea Hq8a"!
+04b2fd   tba
+04b370 I8@0
+04b410 I8@0
+04b4c0 I8@0
+04b905 ) 90 
+04b953 i#y3
+04b9dc h#x3
+04b9fb " A I
+04ba36 *U11
+04bbf5 9 I0 
+04bc36 8 H0
+04bd03 40042
+04be31 08 A
+04c06e HbVD
+04c167 E#PP
+04c1dd @" "S
+04c21d GX?Af
+04c22d D#BS
+04c262 @F BS
+04c29d @" "S
+04c46c 2b6I
+04c473 Ib2b72b8
+04c4c3  R !}
+04c50d 9B9R9b0
+04c74e $zUp3
+04c757 y$V7
+04c809 $z3p
+04c821 0" "V
+04c9a1 PD BS
+04c9ef  D BS
+04c9fb 00tJB
+04ca39 K"K3B
+04cab4 @tA 
+04cb03 +3bU
+04cb62 h 'd
+04cb69 K3`g
+04cb86 +3bE
+04cc17 p3 ]
+04cc22 @tAv
+04cd84  D BS
+04cd9e |uPD
+04cdb0 EPD BS
+04cfbc K"K3G
+04cfd4  K"K3v
+04d184 ;3 #
+04d1a1 ;3 #
+04d1b0 +3 #
+04d4bf D BS
+04d4fb HSI#HC
+04d50a H#wh
+04d511  D BS
+04d53c jK"fS
+04d702   t00t
+04da0a ':# 
+04da27 #)3-
+04da7c &$0!
+04daf3  ,A 
+04ddb5 &"#B
+04ddc4 @@tf
+04df1a "*)'
+04df29 Z`-A
+04df35 "*&@
+04df76 0" =
+04e1cd 8"'cZ
+04e461 3 2o
+04e546 I !A;"1
+04e593 #9$"
+04e5b9 #9$1
+04e645 E8"P3 9"I
+04e70d E8"P3 9"I
+04e743 YAiQb
+04e74a jbyq
+04e8d7 @?1@3
+04ea0b @@t}
+04ea74 h!00t
+04eff4 )!p.
+04f088 )Q9aIqY
+04f150 8aHqX
+04f17c K"72
+04f195 Z3KC
+04f1a5 K3G3
+04f1e3  309
+04f365 UPPt
+04f3b4 $00t
+04f3c4 2BE@
+04f3f0 2BD@
+04f415 300t
+04f441 300t
+04f932   te
+04f97c $ R b
+04f999 "  t
+04fb2b RBE@
+04fc05 Z V:
+04fdfd DPPt
+04fe5b UPPt
+04ff3f s9S9
+050088 welPF
+0509fc '5I0
+050d50 :"Bb
+05145c BcT0
+051753 )Q)a
+0518b6  PPt
+051929  2 K
+051ad3 29"-
+051d64 UZT|
+051e05 "   tF
+051f6f 1Wi,
+051ffb 1Wi,
+0522a3 ;tprA
+0522e7 @S PP
+052304 `bAR
+0523ea ZZP;
+0523f8 UPPt!
+05241a 81 3
+052454 8x!i
+052476 )!13
+0524f8 I1fY
+0525a4 UPPt
+052b06 @" |t
+052b19 PR B
+052c23 "h)|
+052c9e PP$&
+052d45 &#zf3
+053005 J3:;
+053053 0>T0
+053164 0>T0
+05327d 3;<@3
+053333 @DG)
+0533f4 X3H#
+0534fe 5PT 
+05351c ^TPD
+053576 I*):
+053692 XBPGuG
+05369a P^TPD
+0536a3 X>H.
+0536d6 PU$@
+05371a Hrjd|
+0537c0 P^ Y
+053820 XBPGuG9
+05382b P^TPD
+053836 X=H-
+05386a XrJE|
+0538b1 XBPGuP
+053906 PU$@
+053932 PU$@
+05393e I*):
+05394c XBP^T
+053ba3  R "
+053e8d  2A9
+054046 8JQK
+0540f2 +D`#
+054103 0Dc@"c
+05438e iq2Q
+054438 , fc
+0544f1 zp"c@r
+054558 8!GS
+0547de YA2Q
+054972 8r@3 9r8
+0549e6 8r@3 9r8
+054a4f 8r@3 9r8
+054b22 9r`a
+054b4a F`dc
+054ba7 1PX W
+054cde e*P-
+054d56 H VW
+054da0 I!G8
+054e9d 9!79
+054f2f 0"  0` 3
+054f6c i#y3 aA
+054f80 i#y32
+054fa7 )-9=2
+054fba i#y3
+055071 8R0 
+055076 8b0!
+05507b 8r0"
+0550af 9B0 
+0550b4 9R0!
+0550b9 9b0"
+0550be 9r0#
+0550e3  #  
+0550fb  4  300
+055120 cvIM
