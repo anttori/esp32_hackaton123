@@ -1,0 +1,34 @@
+#pragma once
+#include <Arduino.h>
+
+// ---- Wiring (same pins the original "Flappy" firmware used) ----
+constexpr uint8_t PIN_SDA = 21;     // OLED SDA
+constexpr uint8_t PIN_SCL = 22;     // OLED SCL
+constexpr uint8_t PIN_BUTTON = 4;   // push button between G4 and GND (internal pull-up)
+constexpr uint8_t PIN_BUZZER = 23;  // optional active buzzer (+), other leg to GND
+constexpr bool BEEP_ON_PRESS = true;
+
+// ---- Timing ----
+constexpr uint32_t REFRESH_MS = 10UL * 60UL * 1000UL;  // re-fetch a city after 10 min
+constexpr uint32_t RETRY_MS = 15UL * 1000UL;           // retry after a failed fetch
+constexpr uint32_t WIFI_TIMEOUT_MS = 20UL * 1000UL;
+constexpr uint32_t DEBOUNCE_MS = 40;
+
+// ---- Cities (first one is shown on boot) ----
+struct City {
+  const char* name;
+  float lat;
+  float lon;
+};
+
+const City CITIES[] = {
+    {"Haifa", 32.7940f, 34.9896f},
+    {"Tel Aviv", 32.0853f, 34.7818f},
+    {"Jerusalem", 31.7683f, 35.2137f},
+    {"Buenos Aires", -34.6037f, -58.3816f},
+    {"New York", 40.7128f, -74.0060f},
+    {"London", 51.5074f, -0.1278f},
+    {"Tokyo", 35.6762f, 139.6503f},
+    {"Reykjavik", 64.1466f, -21.9426f},
+};
+constexpr size_t CITY_COUNT = sizeof(CITIES) / sizeof(CITIES[0]);
