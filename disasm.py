@@ -25,8 +25,8 @@ print(f"entry=0x{entry:08x}")
 for a, s, fo in segs:
     print(f"  seg load=0x{a:08x} len=0x{len(s):06x} file=0x{fo:06x}")
 
-md = cs.Cs(cs.CS_ARCH_XTENSA, cs.CS_MODE_LITTLE_ENDIAN)
-md.skipdata = True
+md = cs.Cs(cs.CS_ARCH_XTENSA, cs.CS_MODE_XTENSA_ESP32)
+md.skipdata = False
 
 
 def read32(vaddr):
@@ -52,7 +52,16 @@ for a, s, _ in segs:
     if not (0x400C0000 <= a < 0x40400000):
         continue
     regs = {}
-    for ins in md.disasm(s, a):
+    def walk(s, a):
+        i = 0
+        while i < len(s):
+            got = next(md.disasm(s[i:i + 3], a + i, count=1), None)
+            if got is None or got.mnemonic == ".byte":
+                i += 1
+                continue
+            yield got
+            i += got.size
+    for ins in walk(s, a):
         listing.append(ins)
         m, ops = ins.mnemonic, ins.op_str
         parts = [p.strip() for p in ops.split(",")]
@@ -63,7 +72,9 @@ for a, s, _ in segs:
                 pass
         elif m == "l32r" and len(parts) == 2:
             try:
-                lit = int(parts[1], 0)
+                b = ins.bytes
+                imm16 = b[1] | (b[2] << 8)
+                lit = ((ins.address + 3) & ~3) + ((imm16 - 0x10000) << 2)
                 v = read32(lit)
                 if v is not None:
                     regs[parts[0]] = v
@@ -72,10 +83,14 @@ for a, s, _ in segs:
         elif m in ("mov", "mov.n") and len(parts) == 2:
             regs[parts[0]] = regs.get(parts[1])
         elif m.startswith("call"):
-            try:
-                tgt = int(parts[0], 0)
-            except ValueError:
+            if m.startswith("callx"):
                 tgt = None
+            else:
+                b = ins.bytes
+                raw = (b[0] | (b[1] << 8) | (b[2] << 16)) >> 6
+                if raw & 0x20000:
+                    raw -= 0x40000
+                tgt = (ins.address & ~3) + (raw << 2) + 4
             calls[tgt].append((ins.address, {r: regs.get(r) for r in ("a10", "a11", "a12", "a13")}))
             regs = {}
         elif m in ("ret", "ret.n", "retw", "retw.n", "j", "jx", "entry"):
