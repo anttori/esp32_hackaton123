@@ -193,6 +193,7 @@ void setup() {
   pinMode(PIN_BUZZER, OUTPUT);
   digitalWrite(PIN_BUZZER, LOW);
 
+  Wire.begin(PIN_SDA, PIN_SCL);
   u8g2.begin();
   delay(50);
 

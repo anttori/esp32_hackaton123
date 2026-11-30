@@ -1,11 +1,11 @@
 #pragma once
 #include <Arduino.h>
 
-// ---- Wiring (same pins the original "Flappy" firmware used) ----
-constexpr uint8_t PIN_SDA = 21;     // OLED SDA
-constexpr uint8_t PIN_SCL = 22;     // OLED SCL
-constexpr uint8_t PIN_BUTTON = 4;   // push button between G4 and GND (internal pull-up)
-constexpr uint8_t PIN_BUZZER = 23;  // optional active buzzer (+), other leg to GND
+// ---- Wiring: everything on the 3V3/GND header row of the board ----
+constexpr uint8_t PIN_SDA = 33;     // OLED SDA  (Wire.begin(33, 32))
+constexpr uint8_t PIN_SCL = 32;     // OLED SCL
+constexpr uint8_t PIN_BUTTON = 25;  // push button between G25 and GND (internal pull-up)
+constexpr uint8_t PIN_BUZZER = 26;  // optional TMB12A03 active buzzer (+, long leg), other leg to GND
 constexpr bool BEEP_ON_PRESS = true;
 
 // ---- Timing ----

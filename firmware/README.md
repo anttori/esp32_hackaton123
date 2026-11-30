@@ -19,14 +19,20 @@ cached for 10 minutes, so cycling back to a city is instant.
 └────────────────────────────┘
 ```
 
-## Wiring (same pins as the original Flappy firmware)
+## Wiring
+
+All parts use the left header row of the board (3V3 … G33, G32, G25, G26 … GND).
+I2C runs on non-default pins: `Wire.begin(33, 32)` (SDA = G33, SCL = G32).
 
 | Part | ESP32 pin |
 |---|---|
 | OLED VCC / GND | 3V3 / GND |
-| OLED SDA / SCL | G21 / G22 |
-| Push button | G4 ↔ GND (internal pull-up, no resistor) |
-| Buzzer + (optional, short click on press) | G23, other leg → GND |
+| OLED SCL / SDA | G32 / G33 |
+| Push button | G25 ↔ GND (internal pull-up, no resistor) |
+| TMB12A03 active buzzer (optional, click on press) | long leg (+) → G26, short leg → GND |
+
+The board's GND pin is needed by the OLED, button and buzzer: run it to the breadboard's
+blue (–) rail and connect all three to that rail.
 
 ## Setup
 
